@@ -1,25 +1,22 @@
 {
-  "last_snapshot": 138,
+  "last_snapshot": 139,
   "last_data": {
     "uft_median": 60288
   },
-  "count": 138,
-  "last_spot": 43630.175,
-  "last_fr": -0.00092122832528,
+  "count": 139,
+  "last_spot": 44347.68,
+  "last_fr": -0.00287301805432,
   "last_ls": 0,
-  "last_oi": 3.3246,
+  "last_oi": 3.2773,
   "hard_triggers": [
-    "FR\u7a7f\u8d8a+0.000%\uff08+0.01000\u2192-0.00092\uff09",
-    "FR\u7a7f\u8d8a+0.005%\uff08+0.01000\u2192-0.00092\uff09",
-    "Spot\u79fb\u52d5-5,774\uff08>2,410=0.5\u03c3\uff09",
-    "OI\u8df3\u52d5+4,950\u5f35\uff083.82\u21923.32\u842c\uff09"
+    "OI\u8df3\u52d5+473\u5f35\uff083.32\u21923.28\u842c\uff09"
   ],
-  "last_trigger_ts": "2026-12-05T01:51:29.247067+00:00",
+  "last_trigger_ts": "2026-12-05T10:48:11.106374+00:00",
   "fr_armed": {
     "-0.01": true,
     "-0.005": true,
-    "0.0": false,
-    "0.005": false,
+    "0.0": true,
+    "0.005": true,
     "0.01": true
   },
   "t_forced_fired": {
