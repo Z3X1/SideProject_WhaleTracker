@@ -1,1098 +1,1098 @@
 {
-  "spot": 44853.455,
-  "fr": -4.46787456757e-05,
-  "oi": 3.2916,
+  "spot": 46024.555,
+  "fr": -0.0001034348019146,
+  "oi": 3.0753,
   "ls": null,
-  "dvol": 89.78406520422283,
+  "dvol": 90.33074728558655,
   "macd": {
     "15m": {
-      "dif": 215.46,
-      "dea": 120.38,
-      "macd": 190.17
+      "dif": 115.24,
+      "dea": 248.68,
+      "macd": -266.88
     },
     "4h": {
-      "dif": -3655.04,
-      "dea": -3631.83,
-      "macd": -46.42
+      "dif": -3045.84,
+      "dea": -3463.37,
+      "macd": 835.07
     },
     "1d": {
-      "dif": -6040.48,
-      "dea": -4830.54,
-      "macd": -2419.87
+      "dif": -5947.89,
+      "dea": -4812.02,
+      "macd": -2271.74
     }
   },
   "ema": {
     "15m": {
-      "5": 44546.4,
-      "10": 44315.5,
-      "30": 44003.8,
-      "200": 45950.9
+      "5": 46098.2,
+      "10": 46204.8,
+      "30": 46036.5,
+      "200": 46000.2
     },
     "4h": {
-      "5": 44189.6,
-      "10": 45041.4,
-      "30": 50051.4,
-      "200": 62852.9
+      "5": 45301.2,
+      "10": 45429.6,
+      "30": 49574.7,
+      "200": 62524.1
     },
     "1d": {
-      "5": 48205.9,
-      "10": 52313.9,
-      "30": 60858.3,
-      "200": 72602.6
+      "5": 48592.8,
+      "10": 52524.9,
+      "30": 60933.2,
+      "200": 72614.2
     }
   },
   "macd_15m": {
-    "dif": 215.46,
-    "dea": 120.38,
-    "macd": 190.17
+    "dif": 115.24,
+    "dea": 248.68,
+    "macd": -266.88
   },
   "macd_4h": {
-    "dif": -3655.04,
-    "dea": -3631.83,
-    "macd": -46.42
+    "dif": -3045.84,
+    "dea": -3463.37,
+    "macd": 835.07
   },
   "macd_1d": {
-    "dif": -6040.48,
-    "dea": -4830.54,
-    "macd": -2419.87
+    "dif": -5947.89,
+    "dea": -4812.02,
+    "macd": -2271.74
   },
   "options": {
     "11DEC26": {
       "66000": {
-        "call_oi": 1133.8,
+        "call_oi": 1101.6,
         "put_oi": 0.9,
-        "call_iv": 134.1,
-        "put_iv": 134.1
+        "call_iv": 139.77,
+        "put_iv": 139.77
       },
       "75000": {
-        "call_oi": 245.6,
+        "call_oi": 244.9,
         "put_oi": 0.0,
-        "call_iv": 167.73,
-        "put_iv": 167.73
+        "call_iv": 161.31,
+        "put_iv": 161.31
       },
       "67000": {
         "call_oi": 355.8,
         "put_oi": 1.7,
-        "call_iv": 136.87,
-        "put_iv": 136.87
+        "call_iv": 143.11,
+        "put_iv": 143.11
       },
       "30000": {
         "call_oi": 0.0,
-        "put_oi": 121.8,
-        "call_iv": 185.43,
-        "put_iv": 185.43
+        "put_oi": 125.6,
+        "call_iv": 196.13,
+        "put_iv": 196.13
       },
       "65000": {
-        "call_oi": 753.3,
+        "call_oi": 749.0,
         "put_oi": 3.9,
-        "call_iv": 130.62,
-        "put_iv": 130.62
+        "call_iv": 136.45,
+        "put_iv": 136.45
       },
       "46000": {
-        "call_oi": 120.1,
-        "put_oi": 9.1,
-        "call_iv": 110.37,
-        "put_iv": 110.37
+        "call_oi": 117.1,
+        "put_oi": 14.1,
+        "call_iv": 121.56,
+        "put_iv": 121.56
       },
       "68000": {
-        "call_oi": 448.5,
+        "call_oi": 445.6,
         "put_oi": 0.9,
-        "call_iv": 138.33,
-        "put_iv": 138.33
+        "call_iv": 147.9,
+        "put_iv": 147.9
       },
       "56000": {
         "call_oi": 518.4,
-        "put_oi": 636.0,
-        "call_iv": 110.38,
-        "put_iv": 110.38
+        "put_oi": 634.5,
+        "call_iv": 116.57,
+        "put_iv": 116.57
       },
       "52000": {
-        "call_oi": 856.1,
-        "put_oi": 1276.9,
-        "call_iv": 104.32,
-        "put_iv": 104.32
+        "call_oi": 917.0,
+        "put_oi": 1276.4,
+        "call_iv": 114.75,
+        "put_iv": 114.75
       },
       "44000": {
-        "call_oi": 43.4,
-        "put_oi": 92.9,
-        "call_iv": 116.5,
-        "put_iv": 116.5
+        "call_oi": 44.4,
+        "put_oi": 98.3,
+        "call_iv": 127.16,
+        "put_iv": 127.16
       },
       "28000": {
         "call_oi": 0.0,
         "put_oi": 74.1,
-        "call_iv": 200.11,
-        "put_iv": 200.11
+        "call_iv": 210.27,
+        "put_iv": 210.27
       },
       "32000": {
         "call_oi": 0.0,
-        "put_oi": 53.5,
-        "call_iv": 172.5,
-        "put_iv": 172.5
+        "put_oi": 57.1,
+        "call_iv": 181.83,
+        "put_iv": 181.83
       },
       "70000": {
-        "call_oi": 476.4,
+        "call_oi": 476.3,
         "put_oi": 0.4,
-        "call_iv": 146.65,
-        "put_iv": 146.65
+        "call_iv": 148.06,
+        "put_iv": 148.06
       },
       "50000": {
-        "call_oi": 704.7,
-        "put_oi": 1790.5,
-        "call_iv": 104.45,
-        "put_iv": 104.45
+        "call_oi": 873.1,
+        "put_oi": 1777.9,
+        "call_iv": 115.47,
+        "put_iv": 115.47
       },
       "58000": {
-        "call_oi": 943.5,
-        "put_oi": 1303.8,
-        "call_iv": 114.51,
-        "put_iv": 114.51
+        "call_oi": 957.3,
+        "put_oi": 1303.4,
+        "call_iv": 119.73,
+        "put_iv": 119.73
       },
       "38000": {
         "call_oi": 5.3,
-        "put_oi": 133.2,
-        "call_iv": 140.37,
-        "put_iv": 140.37
+        "put_oi": 131.9,
+        "call_iv": 149.68,
+        "put_iv": 149.68
       },
       "40000": {
-        "call_oi": 33.8,
-        "put_oi": 1714.3,
-        "call_iv": 131.8,
-        "put_iv": 131.8
+        "call_oi": 33.3,
+        "put_oi": 1543.6,
+        "call_iv": 141.02,
+        "put_iv": 141.02
       },
       "64000": {
-        "call_oi": 581.0,
+        "call_oi": 603.0,
         "put_oi": 10.4,
-        "call_iv": 130.27,
-        "put_iv": 130.27
+        "call_iv": 134.49,
+        "put_iv": 134.49
       },
       "43000": {
-        "call_oi": 13.3,
-        "put_oi": 154.1,
-        "call_iv": 120.06,
-        "put_iv": 120.06
+        "call_oi": 19.3,
+        "put_oi": 158.1,
+        "call_iv": 130.2,
+        "put_iv": 130.2
       },
       "42000": {
         "call_oi": 7.0,
-        "put_oi": 94.5,
-        "call_iv": 123.79,
-        "put_iv": 123.79
+        "put_oi": 109.5,
+        "call_iv": 133.53,
+        "put_iv": 133.53
       },
       "26000": {
         "call_oi": 1.0,
-        "put_oi": 58.0,
-        "call_iv": 211.44,
-        "put_iv": 211.44
+        "put_oi": 58.2,
+        "call_iv": 227.56,
+        "put_iv": 227.56
       },
       "35000": {
         "call_oi": 0.5,
-        "put_oi": 361.9,
-        "call_iv": 155.35,
-        "put_iv": 155.35
+        "put_oi": 369.4,
+        "call_iv": 164.69,
+        "put_iv": 164.69
       },
       "51000": {
-        "call_oi": 407.9,
-        "put_oi": 175.8,
-        "call_iv": 104.49,
-        "put_iv": 104.49
+        "call_oi": 458.6,
+        "put_oi": 175.7,
+        "call_iv": 114.69,
+        "put_iv": 114.69
       },
       "62000": {
         "call_oi": 1139.7,
-        "put_oi": 542.6,
-        "call_iv": 127.07,
-        "put_iv": 127.07
+        "put_oi": 541.8,
+        "call_iv": 131.43,
+        "put_iv": 131.43
       },
       "63000": {
         "call_oi": 772.5,
-        "put_oi": 593.3,
-        "call_iv": 130.24,
-        "put_iv": 130.24
+        "put_oi": 592.7,
+        "call_iv": 132.29,
+        "put_iv": 132.29
       },
       "34000": {
         "call_oi": 0.0,
-        "put_oi": 58.9,
-        "call_iv": 161.35,
-        "put_iv": 161.35
+        "put_oi": 69.0,
+        "call_iv": 170.28,
+        "put_iv": 170.28
       },
       "53000": {
-        "call_oi": 539.2,
+        "call_oi": 542.1,
         "put_oi": 68.9,
-        "call_iv": 105.31,
-        "put_iv": 105.31
+        "call_iv": 114.77,
+        "put_iv": 114.77
       },
       "59000": {
         "call_oi": 888.5,
         "put_oi": 493.8,
-        "call_iv": 117.9,
-        "put_iv": 117.9
+        "call_iv": 122.98,
+        "put_iv": 122.98
       },
       "49000": {
-        "call_oi": 99.6,
+        "call_oi": 103.4,
         "put_oi": 31.3,
-        "call_iv": 104.96,
-        "put_iv": 104.96
+        "call_iv": 116.37,
+        "put_iv": 116.37
       },
       "47000": {
-        "call_oi": 48.7,
-        "put_oi": 0.0,
-        "call_iv": 107.96,
-        "put_iv": 107.96
+        "call_oi": 51.2,
+        "put_oi": 0.1,
+        "call_iv": 119.64,
+        "put_iv": 119.64
       },
       "55000": {
-        "call_oi": 1409.5,
-        "put_oi": 1019.7,
-        "call_iv": 107.82,
-        "put_iv": 107.82
+        "call_oi": 1422.5,
+        "put_oi": 1019.6,
+        "call_iv": 115.51,
+        "put_iv": 115.51
       },
       "61000": {
-        "call_oi": 975.8,
+        "call_oi": 972.8,
         "put_oi": 635.5,
-        "call_iv": 123.5,
-        "put_iv": 123.5
+        "call_iv": 127.29,
+        "put_iv": 127.29
       },
       "60000": {
-        "call_oi": 804.1,
+        "call_oi": 804.6,
         "put_oi": 622.5,
-        "call_iv": 121.22,
-        "put_iv": 121.22
+        "call_iv": 126.05,
+        "put_iv": 126.05
       },
       "54000": {
-        "call_oi": 1222.1,
-        "put_oi": 506.3,
-        "call_iv": 106.12,
-        "put_iv": 106.12
+        "call_oi": 1218.9,
+        "put_oi": 504.8,
+        "call_iv": 114.98,
+        "put_iv": 114.98
       },
       "57000": {
-        "call_oi": 398.2,
-        "put_oi": 712.9,
-        "call_iv": 112.14,
-        "put_iv": 112.14
+        "call_oi": 400.9,
+        "put_oi": 712.5,
+        "call_iv": 118.19,
+        "put_iv": 118.19
       },
       "48000": {
-        "call_oi": 223.9,
-        "put_oi": 302.1,
-        "call_iv": 106.24,
-        "put_iv": 106.24
+        "call_oi": 232.3,
+        "put_oi": 301.7,
+        "call_iv": 117.83,
+        "put_iv": 117.83
       },
       "22000": {
         "call_oi": 1.9,
-        "put_oi": 47.9,
-        "call_iv": 251.47,
-        "put_iv": 251.47
+        "put_oi": 52.9,
+        "call_iv": 251.65,
+        "put_iv": 251.65
       },
       "45000": {
         "call_oi": 125.7,
-        "put_oi": 590.9,
-        "call_iv": 113.16,
-        "put_iv": 113.16
+        "put_oi": 590.0,
+        "call_iv": 124.56,
+        "put_iv": 124.56
       }
     },
     "25DEC26": {
       "53000": {
-        "call_oi": 51.0,
-        "put_oi": 5.9,
-        "call_iv": 83.4,
-        "put_iv": 83.4
+        "call_oi": 52.9,
+        "put_oi": 3.4,
+        "call_iv": 90.02,
+        "put_iv": 90.02
       },
       "92000": {
         "call_oi": 1198.8,
         "put_oi": 25.1,
-        "call_iv": 119.83,
-        "put_iv": 119.83
+        "call_iv": 116.43,
+        "put_iv": 116.43
       },
       "108000": {
-        "call_oi": 308.0,
+        "call_oi": 306.8,
         "put_oi": 0.1,
-        "call_iv": 134.77,
-        "put_iv": 134.77
+        "call_iv": 134.19,
+        "put_iv": 134.19
       },
       "96000": {
-        "call_oi": 1772.8,
+        "call_oi": 1772.3,
         "put_oi": 17.6,
-        "call_iv": 122.63,
-        "put_iv": 122.63
+        "call_iv": 120.24,
+        "put_iv": 120.24
       },
       "90000": {
-        "call_oi": 5556.2,
-        "put_oi": 650.4,
-        "call_iv": 117.54,
-        "put_iv": 117.54
+        "call_oi": 5555.7,
+        "put_oi": 650.1,
+        "call_iv": 116.0,
+        "put_iv": 116.0
       },
       "49000": {
-        "call_oi": 82.7,
+        "call_oi": 77.6,
         "put_oi": 125.4,
-        "call_iv": 86.19,
-        "put_iv": 86.19
+        "call_iv": 92.7,
+        "put_iv": 92.7
       },
       "190000": {
-        "call_oi": 899.3,
+        "call_oi": 896.3,
         "put_oi": 0.0,
-        "call_iv": 195.81,
-        "put_iv": 195.81
+        "call_iv": 198.07,
+        "put_iv": 198.07
       },
       "160000": {
-        "call_oi": 1799.4,
+        "call_oi": 1799.3,
         "put_oi": 0.1,
-        "call_iv": 180.83,
-        "put_iv": 180.83
+        "call_iv": 177.02,
+        "put_iv": 177.02
       },
       "120000": {
-        "call_oi": 5687.8,
+        "call_oi": 5682.7,
         "put_oi": 31.4,
-        "call_iv": 144.68,
-        "put_iv": 144.68
+        "call_iv": 146.77,
+        "put_iv": 146.77
       },
       "170000": {
-        "call_oi": 1987.7,
+        "call_oi": 1987.3,
         "put_oi": 0.1,
-        "call_iv": 188.28,
-        "put_iv": 188.28
+        "call_iv": 184.5,
+        "put_iv": 184.5
       },
       "74000": {
-        "call_oi": 983.4,
-        "put_oi": 783.0,
-        "call_iv": 100.4,
-        "put_iv": 100.4
+        "call_oi": 982.6,
+        "put_oi": 782.3,
+        "call_iv": 101.01,
+        "put_iv": 101.01
       },
       "84000": {
         "call_oi": 1055.3,
         "put_oi": 248.3,
-        "call_iv": 110.09,
-        "put_iv": 110.09
+        "call_iv": 112.65,
+        "put_iv": 112.65
       },
       "104000": {
-        "call_oi": 185.4,
+        "call_oi": 185.2,
         "put_oi": 3.6,
-        "call_iv": 132.11,
-        "put_iv": 132.11
+        "call_iv": 129.04,
+        "put_iv": 129.04
       },
       "58000": {
-        "call_oi": 1913.2,
+        "call_oi": 1961.9,
         "put_oi": 2592.2,
-        "call_iv": 83.48,
-        "put_iv": 83.48
+        "call_iv": 89.65,
+        "put_iv": 89.65
       },
       "95000": {
         "call_oi": 2314.3,
-        "put_oi": 88.3,
-        "call_iv": 121.28,
-        "put_iv": 121.28
+        "put_oi": 87.9,
+        "call_iv": 119.1,
+        "put_iv": 119.1
       },
       "70000": {
-        "call_oi": 3733.6,
+        "call_oi": 3726.8,
         "put_oi": 3076.5,
-        "call_iv": 95.2,
-        "put_iv": 95.2
+        "call_iv": 96.91,
+        "put_iv": 96.91
       },
       "125000": {
         "call_oi": 666.5,
         "put_oi": 8.1,
-        "call_iv": 149.9,
-        "put_iv": 149.9
+        "call_iv": 152.17,
+        "put_iv": 152.17
       },
       "100000": {
         "call_oi": 6344.1,
         "put_oi": 295.4,
-        "call_iv": 126.76,
-        "put_iv": 126.76
+        "call_iv": 125.82,
+        "put_iv": 125.82
       },
       "220000": {
-        "call_oi": 168.4,
+        "call_oi": 168.0,
         "put_oi": 2.9,
-        "call_iv": 213.01,
-        "put_iv": 213.01
+        "call_iv": 215.7,
+        "put_iv": 215.7
       },
       "56000": {
-        "call_oi": 288.3,
-        "put_oi": 2730.2,
-        "call_iv": 83.27,
-        "put_iv": 83.27
+        "call_oi": 260.5,
+        "put_oi": 2730.4,
+        "call_iv": 89.65,
+        "put_iv": 89.65
       },
       "140000": {
         "call_oi": 1399.0,
         "put_oi": 1.5,
-        "call_iv": 164.22,
-        "put_iv": 164.22
+        "call_iv": 164.75,
+        "put_iv": 164.75
       },
       "76000": {
-        "call_oi": 1242.1,
-        "put_oi": 676.6,
-        "call_iv": 102.63,
-        "put_iv": 102.63
+        "call_oi": 1237.4,
+        "put_oi": 675.5,
+        "call_iv": 102.52,
+        "put_iv": 102.52
       },
       "250000": {
         "call_oi": 1203.9,
         "put_oi": 10.0,
-        "call_iv": 228.79,
-        "put_iv": 228.79
+        "call_iv": 228.26,
+        "put_iv": 228.26
       },
       "65000": {
-        "call_oi": 3452.1,
-        "put_oi": 1249.8,
-        "call_iv": 88.81,
-        "put_iv": 88.81
+        "call_oi": 3448.5,
+        "put_oi": 1247.7,
+        "call_iv": 92.61,
+        "put_iv": 92.61
       },
       "61000": {
-        "call_oi": 636.1,
+        "call_oi": 636.3,
         "put_oi": 7.9,
-        "call_iv": 85.02,
-        "put_iv": 85.02
+        "call_iv": 89.74,
+        "put_iv": 89.74
       },
       "40000": {
         "call_oi": 278.6,
-        "put_oi": 6177.8,
-        "call_iv": 102.53,
-        "put_iv": 102.53
+        "put_oi": 6203.7,
+        "call_iv": 105.76,
+        "put_iv": 105.76
       },
       "135000": {
         "call_oi": 1582.8,
         "put_oi": 0.7,
-        "call_iv": 159.65,
-        "put_iv": 159.65
+        "call_iv": 160.07,
+        "put_iv": 160.07
       },
       "51000": {
-        "call_oi": 32.6,
-        "put_oi": 60.9,
-        "call_iv": 84.2,
-        "put_iv": 84.2
+        "call_oi": 58.7,
+        "put_oi": 61.2,
+        "call_iv": 91.1,
+        "put_iv": 91.1
       },
       "20000": {
         "call_oi": 13.8,
-        "put_oi": 4350.5,
-        "call_iv": 167.85,
-        "put_iv": 167.85
+        "put_oi": 4721.7,
+        "call_iv": 172.8,
+        "put_iv": 172.8
       },
       "62000": {
-        "call_oi": 3248.3,
+        "call_oi": 3247.2,
         "put_oi": 3003.9,
-        "call_iv": 85.53,
-        "put_iv": 85.53
+        "call_iv": 90.42,
+        "put_iv": 90.42
       },
       "60000": {
-        "call_oi": 7176.0,
-        "put_oi": 6425.4,
-        "call_iv": 84.41,
-        "put_iv": 84.41
+        "call_oi": 7176.1,
+        "put_oi": 6424.4,
+        "call_iv": 89.69,
+        "put_iv": 89.69
       },
       "43000": {
-        "call_oi": 94.8,
-        "put_oi": 142.5,
-        "call_iv": 96.36,
-        "put_iv": 96.36
+        "call_oi": 97.8,
+        "put_oi": 130.4,
+        "call_iv": 100.45,
+        "put_iv": 100.45
       },
       "44000": {
-        "call_oi": 161.5,
-        "put_oi": 312.1,
-        "call_iv": 94.3,
-        "put_iv": 94.3
+        "call_oi": 162.9,
+        "put_oi": 309.1,
+        "call_iv": 98.89,
+        "put_iv": 98.89
       },
       "210000": {
         "call_oi": 167.8,
         "put_oi": 0.0,
-        "call_iv": 207.59,
-        "put_iv": 207.59
+        "call_iv": 210.14,
+        "put_iv": 210.14
       },
       "47000": {
-        "call_oi": 79.9,
+        "call_oi": 84.8,
         "put_oi": 3.4,
-        "call_iv": 88.96,
-        "put_iv": 88.96
+        "call_iv": 94.82,
+        "put_iv": 94.82
       },
       "80000": {
-        "call_oi": 8303.9,
-        "put_oi": 3371.1,
-        "call_iv": 106.66,
-        "put_iv": 106.66
+        "call_oi": 8298.9,
+        "put_oi": 3371.0,
+        "call_iv": 109.38,
+        "put_iv": 109.38
       },
       "105000": {
         "call_oi": 1084.8,
         "put_oi": 101.7,
-        "call_iv": 132.11,
-        "put_iv": 132.11
+        "call_iv": 130.35,
+        "put_iv": 130.35
       },
       "200000": {
-        "call_oi": 581.5,
+        "call_oi": 579.7,
         "put_oi": 0.0,
-        "call_iv": 201.86,
-        "put_iv": 201.86
+        "call_iv": 204.27,
+        "put_iv": 204.27
       },
       "72000": {
-        "call_oi": 2536.5,
-        "put_oi": 1968.8,
-        "call_iv": 97.7,
-        "put_iv": 97.7
+        "call_oi": 2537.6,
+        "put_oi": 1968.5,
+        "call_iv": 99.51,
+        "put_iv": 99.51
       },
       "85000": {
         "call_oi": 2702.8,
         "put_oi": 745.3,
-        "call_iv": 111.59,
-        "put_iv": 111.59
+        "call_iv": 113.07,
+        "put_iv": 113.07
       },
       "130000": {
         "call_oi": 1668.1,
         "put_oi": 53.6,
-        "call_iv": 154.88,
-        "put_iv": 154.88
+        "call_iv": 155.21,
+        "put_iv": 155.21
       },
       "86000": {
         "call_oi": 3256.4,
         "put_oi": 162.1,
-        "call_iv": 112.47,
-        "put_iv": 112.47
+        "call_iv": 113.08,
+        "put_iv": 113.08
       },
       "54000": {
-        "call_oi": 540.6,
+        "call_oi": 540.1,
         "put_oi": 3000.0,
-        "call_iv": 83.35,
-        "put_iv": 83.35
+        "call_iv": 89.65,
+        "put_iv": 89.65
       },
       "45000": {
-        "call_oi": 333.0,
-        "put_oi": 7138.2,
-        "call_iv": 92.38,
-        "put_iv": 92.38
+        "call_oi": 378.1,
+        "put_oi": 7136.5,
+        "call_iv": 97.39,
+        "put_iv": 97.39
       },
       "68000": {
-        "call_oi": 3533.7,
+        "call_oi": 3533.9,
         "put_oi": 1252.3,
-        "call_iv": 93.15,
-        "put_iv": 93.15
+        "call_iv": 94.97,
+        "put_iv": 94.97
       },
       "46000": {
-        "call_oi": 13.4,
-        "put_oi": 0.7,
-        "call_iv": 90.6,
-        "put_iv": 90.6
+        "call_oi": 78.5,
+        "put_oi": 0.8,
+        "call_iv": 96.02,
+        "put_iv": 96.02
       },
       "115000": {
-        "call_oi": 2295.9,
+        "call_oi": 2291.4,
         "put_oi": 5.0,
-        "call_iv": 139.21,
-        "put_iv": 139.21
+        "call_iv": 141.1,
+        "put_iv": 141.1
       },
       "102000": {
-        "call_oi": 480.9,
+        "call_oi": 480.7,
         "put_oi": 9.5,
-        "call_iv": 129.47,
-        "put_iv": 129.47
+        "call_iv": 126.37,
+        "put_iv": 126.37
       },
       "73000": {
-        "call_oi": 728.4,
+        "call_oi": 726.2,
         "put_oi": 251.2,
-        "call_iv": 98.91,
-        "put_iv": 98.91
+        "call_iv": 100.44,
+        "put_iv": 100.44
       },
       "67000": {
-        "call_oi": 1040.2,
+        "call_oi": 1040.1,
         "put_oi": 206.3,
-        "call_iv": 91.85,
-        "put_iv": 91.85
+        "call_iv": 93.76,
+        "put_iv": 93.76
       },
       "230000": {
-        "call_oi": 151.4,
+        "call_oi": 149.4,
         "put_oi": 1.9,
-        "call_iv": 218.18,
-        "put_iv": 218.18
+        "call_iv": 220.84,
+        "put_iv": 220.84
       },
       "50000": {
-        "call_oi": 749.2,
-        "put_oi": 8061.4,
-        "call_iv": 85.08,
-        "put_iv": 85.08
+        "call_oi": 771.7,
+        "put_oi": 8029.4,
+        "call_iv": 91.8,
+        "put_iv": 91.8
       },
       "64000": {
-        "call_oi": 1229.4,
+        "call_oi": 1228.4,
         "put_oi": 1353.9,
-        "call_iv": 87.71,
-        "put_iv": 87.71
+        "call_iv": 91.14,
+        "put_iv": 91.14
       },
       "240000": {
         "call_oi": 459.3,
         "put_oi": 2.0,
-        "call_iv": 224.32,
-        "put_iv": 224.32
+        "call_iv": 222.31,
+        "put_iv": 222.31
       },
       "38000": {
         "call_oi": 0.1,
-        "put_oi": 32.2,
-        "call_iv": 106.75,
-        "put_iv": 106.75
+        "put_oi": 93.3,
+        "call_iv": 109.53,
+        "put_iv": 109.53
       },
       "150000": {
         "call_oi": 1651.3,
         "put_oi": 7.7,
-        "call_iv": 172.84,
-        "put_iv": 172.84
+        "call_iv": 173.58,
+        "put_iv": 173.58
       },
       "98000": {
         "call_oi": 1162.3,
         "put_oi": 3.9,
-        "call_iv": 124.75,
-        "put_iv": 124.75
+        "call_iv": 123.14,
+        "put_iv": 123.14
       },
       "82000": {
         "call_oi": 1644.9,
         "put_oi": 1387.6,
-        "call_iv": 108.5,
-        "put_iv": 108.5
+        "call_iv": 110.13,
+        "put_iv": 110.13
       },
       "180000": {
-        "call_oi": 1392.0,
+        "call_oi": 1391.8,
         "put_oi": 1.6,
-        "call_iv": 189.41,
-        "put_iv": 189.41
+        "call_iv": 191.49,
+        "put_iv": 191.49
       },
       "35000": {
-        "call_oi": 100.1,
-        "put_oi": 6901.3,
-        "call_iv": 113.39,
-        "put_iv": 113.39
+        "call_oi": 99.0,
+        "put_oi": 6853.2,
+        "call_iv": 116.31,
+        "put_iv": 116.31
       },
       "42000": {
-        "call_oi": 38.3,
-        "put_oi": 183.7,
-        "call_iv": 98.34,
-        "put_iv": 98.34
+        "call_oi": 40.1,
+        "put_oi": 186.4,
+        "call_iv": 102.12,
+        "put_iv": 102.12
       },
       "110000": {
-        "call_oi": 2939.3,
+        "call_oi": 2938.0,
         "put_oi": 81.0,
-        "call_iv": 137.21,
-        "put_iv": 137.21
+        "call_iv": 136.69,
+        "put_iv": 136.69
       },
       "106000": {
-        "call_oi": 633.1,
+        "call_oi": 632.2,
         "put_oi": 6.3,
-        "call_iv": 132.28,
-        "put_iv": 132.28
+        "call_iv": 131.64,
+        "put_iv": 131.64
       },
       "48000": {
-        "call_oi": 80.4,
+        "call_oi": 81.4,
         "put_oi": 7.3,
-        "call_iv": 87.47,
-        "put_iv": 87.47
+        "call_iv": 93.7,
+        "put_iv": 93.7
       },
       "30000": {
         "call_oi": 340.6,
-        "put_oi": 3099.1,
-        "call_iv": 126.26,
-        "put_iv": 126.26
+        "put_oi": 3132.8,
+        "call_iv": 130.21,
+        "put_iv": 130.21
       },
       "52000": {
-        "call_oi": 675.1,
-        "put_oi": 1795.2,
-        "call_iv": 83.52,
-        "put_iv": 83.52
+        "call_oi": 725.3,
+        "put_oi": 1795.1,
+        "call_iv": 90.48,
+        "put_iv": 90.48
       },
       "94000": {
-        "call_oi": 1268.8,
+        "call_oi": 1268.5,
         "put_oi": 5.9,
-        "call_iv": 120.08,
-        "put_iv": 120.08
+        "call_iv": 118.63,
+        "put_iv": 118.63
       },
       "55000": {
-        "call_oi": 1691.0,
-        "put_oi": 3612.6,
-        "call_iv": 83.24,
-        "put_iv": 83.24
+        "call_oi": 1640.7,
+        "put_oi": 3611.1,
+        "call_iv": 89.65,
+        "put_iv": 89.65
       },
       "59000": {
         "call_oi": 132.2,
         "put_oi": 351.1,
-        "call_iv": 83.76,
-        "put_iv": 83.76
+        "call_iv": 89.67,
+        "put_iv": 89.67
       },
       "78000": {
         "call_oi": 2159.0,
         "put_oi": 1578.8,
-        "call_iv": 104.32,
-        "put_iv": 104.32
+        "call_iv": 105.57,
+        "put_iv": 105.57
       },
       "75000": {
-        "call_oi": 3007.3,
+        "call_oi": 2999.5,
         "put_oi": 2322.0,
-        "call_iv": 101.6,
-        "put_iv": 101.6
+        "call_iv": 102.51,
+        "put_iv": 102.51
       },
       "88000": {
         "call_oi": 4238.6,
         "put_oi": 190.7,
-        "call_iv": 115.4,
-        "put_iv": 115.4
+        "call_iv": 113.9,
+        "put_iv": 113.9
       },
       "66000": {
-        "call_oi": 1227.8,
+        "call_oi": 1188.3,
         "put_oi": 1336.0,
-        "call_iv": 90.09,
-        "put_iv": 90.09
+        "call_iv": 92.92,
+        "put_iv": 92.92
       }
     },
     "26MAR27": {
       "48000": {
-        "call_oi": 13.3,
-        "put_oi": 48.2,
-        "call_iv": 73.62,
-        "put_iv": 73.62
+        "call_oi": 113.3,
+        "put_oi": 150.3,
+        "call_iv": 74.75,
+        "put_iv": 74.75
       },
       "25000": {
         "call_oi": 0.0,
-        "put_oi": 105.3,
-        "call_iv": 97.08,
-        "put_iv": 97.08
+        "put_oi": 108.5,
+        "call_iv": 97.41,
+        "put_iv": 97.41
       },
       "28000": {
         "call_oi": 0.0,
         "put_oi": 24.0,
-        "call_iv": 93.45,
-        "put_iv": 93.45
+        "call_iv": 93.64,
+        "put_iv": 93.64
       },
       "160000": {
         "call_oi": 1062.1,
         "put_oi": 0.1,
-        "call_iv": 90.9,
-        "put_iv": 90.9
+        "call_iv": 86.0,
+        "put_iv": 86.0
       },
       "72000": {
         "call_oi": 722.5,
         "put_oi": 633.8,
-        "call_iv": 63.18,
-        "put_iv": 63.18
+        "call_iv": 63.39,
+        "put_iv": 63.39
       },
       "104000": {
-        "call_oi": 129.1,
+        "call_oi": 128.8,
         "put_oi": 3.9,
-        "call_iv": 73.23,
-        "put_iv": 73.23
+        "call_iv": 70.75,
+        "put_iv": 70.75
       },
       "130000": {
         "call_oi": 1451.8,
         "put_oi": 1.0,
-        "call_iv": 80.84,
-        "put_iv": 80.84
+        "call_iv": 78.73,
+        "put_iv": 78.73
       },
       "40000": {
-        "call_oi": 206.6,
-        "put_oi": 2996.7,
-        "call_iv": 81.02,
-        "put_iv": 81.02
+        "call_oi": 198.8,
+        "put_oi": 3010.7,
+        "call_iv": 81.4,
+        "put_iv": 81.4
       },
       "85000": {
-        "call_oi": 784.2,
+        "call_oi": 795.9,
         "put_oi": 64.9,
-        "call_iv": 65.82,
-        "put_iv": 65.82
+        "call_iv": 64.27,
+        "put_iv": 64.27
       },
       "55000": {
-        "call_oi": 798.2,
+        "call_oi": 866.2,
         "put_oi": 2741.7,
-        "call_iv": 68.09,
-        "put_iv": 68.09
+        "call_iv": 69.6,
+        "put_iv": 69.6
       },
       "62000": {
-        "call_oi": 911.8,
-        "put_oi": 539.7,
-        "call_iv": 64.16,
-        "put_iv": 64.16
+        "call_oi": 1039.0,
+        "put_oi": 539.6,
+        "call_iv": 65.63,
+        "put_iv": 65.63
       },
       "82000": {
-        "call_oi": 1299.7,
+        "call_oi": 1300.3,
         "put_oi": 173.5,
-        "call_iv": 64.43,
-        "put_iv": 64.43
+        "call_iv": 64.13,
+        "put_iv": 64.13
       },
       "112000": {
         "call_oi": 96.1,
         "put_oi": 0.1,
-        "call_iv": 75.91,
-        "put_iv": 75.91
+        "call_iv": 73.39,
+        "put_iv": 73.39
       },
       "78000": {
         "call_oi": 812.9,
         "put_oi": 506.1,
-        "call_iv": 64.16,
-        "put_iv": 64.16
+        "call_iv": 63.56,
+        "put_iv": 63.56
       },
       "96000": {
-        "call_oi": 335.8,
+        "call_oi": 336.0,
         "put_oi": 10.4,
-        "call_iv": 69.74,
-        "put_iv": 69.74
+        "call_iv": 67.68,
+        "put_iv": 67.68
       },
       "80000": {
-        "call_oi": 2311.3,
+        "call_oi": 2311.8,
         "put_oi": 537.9,
-        "call_iv": 64.22,
-        "put_iv": 64.22
+        "call_iv": 64.0,
+        "put_iv": 64.0
       },
       "70000": {
-        "call_oi": 1079.2,
+        "call_oi": 1219.5,
         "put_oi": 795.5,
-        "call_iv": 63.08,
-        "put_iv": 63.08
+        "call_iv": 63.54,
+        "put_iv": 63.54
       },
       "45000": {
-        "call_oi": 486.9,
-        "put_oi": 1678.0,
-        "call_iv": 76.33,
-        "put_iv": 76.33
+        "call_oi": 487.9,
+        "put_oi": 1688.4,
+        "call_iv": 77.23,
+        "put_iv": 77.23
       },
       "105000": {
         "call_oi": 292.2,
         "put_oi": 2.8,
-        "call_iv": 73.47,
-        "put_iv": 73.47
+        "call_iv": 71.09,
+        "put_iv": 71.09
       },
       "100000": {
         "call_oi": 1311.2,
         "put_oi": 12.9,
-        "call_iv": 71.53,
-        "put_iv": 71.53
+        "call_iv": 69.28,
+        "put_iv": 69.28
       },
       "140000": {
         "call_oi": 1024.4,
         "put_oi": 10.9,
-        "call_iv": 84.43,
-        "put_iv": 84.43
+        "call_iv": 81.8,
+        "put_iv": 81.8
       },
       "108000": {
         "call_oi": 313.2,
         "put_oi": 0.1,
-        "call_iv": 74.82,
-        "put_iv": 74.82
+        "call_iv": 72.12,
+        "put_iv": 72.12
       },
       "106000": {
         "call_oi": 107.9,
         "put_oi": 0.1,
-        "call_iv": 73.84,
-        "put_iv": 73.84
+        "call_iv": 71.37,
+        "put_iv": 71.37
       },
       "60000": {
-        "call_oi": 1605.3,
-        "put_oi": 1867.5,
-        "call_iv": 65.14,
-        "put_iv": 65.14
+        "call_oi": 1626.2,
+        "put_oi": 1862.6,
+        "call_iv": 66.46,
+        "put_iv": 66.46
       },
       "42000": {
-        "call_oi": 0.1,
-        "put_oi": 11.9,
-        "call_iv": 79.06,
-        "put_iv": 79.05
+        "call_oi": 11.1,
+        "put_oi": 64.2,
+        "call_iv": 79.81,
+        "put_iv": 79.81
       },
       "180000": {
         "call_oi": 1151.6,
         "put_oi": 133.1,
-        "call_iv": 95.0,
-        "put_iv": 95.0
+        "call_iv": 89.23,
+        "put_iv": 89.23
       },
       "92000": {
-        "call_oi": 302.2,
+        "call_oi": 302.4,
         "put_oi": 20.9,
-        "call_iv": 68.19,
-        "put_iv": 68.19
+        "call_iv": 66.44,
+        "put_iv": 66.44
       },
       "65000": {
-        "call_oi": 1235.4,
+        "call_oi": 1255.4,
         "put_oi": 1163.3,
-        "call_iv": 63.74,
-        "put_iv": 63.74
+        "call_iv": 64.71,
+        "put_iv": 64.71
       },
       "90000": {
-        "call_oi": 1261.7,
+        "call_oi": 1261.9,
         "put_oi": 42.7,
-        "call_iv": 67.56,
-        "put_iv": 67.56
+        "call_iv": 65.56,
+        "put_iv": 65.56
       },
       "46000": {
-        "call_oi": 24.1,
-        "put_oi": 38.0,
-        "call_iv": 75.38,
-        "put_iv": 75.39
+        "call_oi": 28.1,
+        "put_oi": 62.7,
+        "call_iv": 76.38,
+        "put_iv": 76.38
       },
       "15000": {
         "call_oi": 0.0,
         "put_oi": 58.3,
-        "call_iv": 113.87,
-        "put_iv": 113.87
+        "call_iv": 116.1,
+        "put_iv": 116.1
       },
       "98000": {
-        "call_oi": 186.3,
+        "call_oi": 186.5,
         "put_oi": 1.6,
-        "call_iv": 70.15,
-        "put_iv": 70.15
+        "call_iv": 68.25,
+        "put_iv": 68.25
       },
       "170000": {
-        "call_oi": 1200.5,
+        "call_oi": 1202.5,
         "put_oi": 0.4,
-        "call_iv": 93.95,
-        "put_iv": 93.95
+        "call_iv": 88.57,
+        "put_iv": 88.57
       },
       "54000": {
         "call_oi": 231.2,
         "put_oi": 258.7,
-        "call_iv": 68.81,
-        "put_iv": 68.81
+        "call_iv": 70.35,
+        "put_iv": 70.35
       },
       "150000": {
         "call_oi": 1768.0,
         "put_oi": 0.6,
-        "call_iv": 87.48,
-        "put_iv": 87.48
+        "call_iv": 83.91,
+        "put_iv": 83.91
       },
       "56000": {
-        "call_oi": 254.0,
+        "call_oi": 239.0,
         "put_oi": 288.3,
-        "call_iv": 67.49,
-        "put_iv": 67.49
+        "call_iv": 69.01,
+        "put_iv": 69.01
       },
       "86000": {
-        "call_oi": 863.7,
+        "call_oi": 866.6,
         "put_oi": 43.1,
-        "call_iv": 65.94,
-        "put_iv": 65.94
+        "call_iv": 64.71,
+        "put_iv": 64.71
       },
       "120000": {
         "call_oi": 754.1,
         "put_oi": 9.9,
-        "call_iv": 78.28,
-        "put_iv": 78.28
+        "call_iv": 75.96,
+        "put_iv": 75.96
       },
       "44000": {
-        "call_oi": 0.1,
-        "put_oi": 105.5,
-        "call_iv": 77.22,
-        "put_iv": 77.22
+        "call_oi": 4.1,
+        "put_oi": 129.7,
+        "call_iv": 78.06,
+        "put_iv": 78.06
       },
       "95000": {
         "call_oi": 1182.1,
         "put_oi": 10.3,
-        "call_iv": 69.38,
-        "put_iv": 69.38
+        "call_iv": 67.17,
+        "put_iv": 67.17
       },
       "75000": {
         "call_oi": 607.5,
         "put_oi": 147.8,
-        "call_iv": 63.8,
-        "put_iv": 63.8
+        "call_iv": 63.16,
+        "put_iv": 63.16
       },
       "110000": {
         "call_oi": 1795.6,
         "put_oi": 5.1,
-        "call_iv": 74.82,
-        "put_iv": 74.82
+        "call_iv": 72.71,
+        "put_iv": 72.71
       },
       "125000": {
         "call_oi": 434.1,
         "put_oi": 0.1,
-        "call_iv": 80.69,
-        "put_iv": 80.69
+        "call_iv": 77.62,
+        "put_iv": 77.62
       },
       "30000": {
         "call_oi": 6.7,
-        "put_oi": 263.2,
-        "call_iv": 91.17,
-        "put_iv": 91.17
+        "put_oi": 421.0,
+        "call_iv": 91.18,
+        "put_iv": 91.18
       },
       "64000": {
-        "call_oi": 566.0,
+        "call_oi": 544.7,
         "put_oi": 151.0,
-        "call_iv": 64.03,
-        "put_iv": 64.03
+        "call_iv": 64.71,
+        "put_iv": 64.71
       },
       "50000": {
-        "call_oi": 127.7,
-        "put_oi": 2736.7,
-        "call_iv": 71.89,
-        "put_iv": 71.89
+        "call_oi": 191.7,
+        "put_oi": 2733.6,
+        "call_iv": 73.23,
+        "put_iv": 73.23
       },
       "20000": {
         "call_oi": 0.0,
-        "put_oi": 59.3,
-        "call_iv": 104.21,
-        "put_iv": 104.21
+        "put_oi": 66.3,
+        "call_iv": 105.21,
+        "put_iv": 105.21
       },
       "190000": {
         "call_oi": 667.0,
         "put_oi": 74.9,
-        "call_iv": 96.95,
-        "put_iv": 96.95
+        "call_iv": 90.1,
+        "put_iv": 90.1
       },
       "76000": {
-        "call_oi": 764.4,
+        "call_oi": 766.2,
         "put_oi": 1102.5,
-        "call_iv": 63.97,
-        "put_iv": 63.97
+        "call_iv": 63.37,
+        "put_iv": 63.37
       },
       "88000": {
         "call_oi": 907.4,
         "put_oi": 61.5,
-        "call_iv": 66.42,
-        "put_iv": 66.42
+        "call_iv": 64.92,
+        "put_iv": 64.92
       },
       "200000": {
-        "call_oi": 637.5,
+        "call_oi": 638.4,
         "put_oi": 191.0,
-        "call_iv": 96.95,
-        "put_iv": 96.95
+        "call_iv": 91.72,
+        "put_iv": 91.72
       },
       "102000": {
-        "call_oi": 142.4,
+        "call_oi": 142.3,
         "put_oi": 0.1,
-        "call_iv": 72.69,
-        "put_iv": 72.69
+        "call_iv": 70.02,
+        "put_iv": 70.02
       },
       "52000": {
-        "call_oi": 389.1,
+        "call_oi": 391.0,
         "put_oi": 942.9,
-        "call_iv": 70.27,
-        "put_iv": 70.27
+        "call_iv": 71.71,
+        "put_iv": 71.71
       },
       "68000": {
-        "call_oi": 746.6,
+        "call_oi": 741.3,
         "put_oi": 682.1,
-        "call_iv": 63.17,
-        "put_iv": 63.17
+        "call_iv": 63.91,
+        "put_iv": 63.91
       },
       "115000": {
         "call_oi": 588.7,
         "put_oi": 2.7,
-        "call_iv": 77.29,
-        "put_iv": 77.29
+        "call_iv": 74.43,
+        "put_iv": 74.43
       },
       "58000": {
-        "call_oi": 543.1,
+        "call_oi": 559.6,
         "put_oi": 374.0,
-        "call_iv": 66.21,
-        "put_iv": 66.21
+        "call_iv": 67.76,
+        "put_iv": 67.76
       },
       "94000": {
         "call_oi": 261.2,
         "put_oi": 19.6,
-        "call_iv": 69.13,
-        "put_iv": 69.13
+        "call_iv": 67.12,
+        "put_iv": 67.12
       },
       "66000": {
-        "call_oi": 512.8,
+        "call_oi": 534.6,
         "put_oi": 134.1,
-        "call_iv": 63.42,
-        "put_iv": 63.42
+        "call_iv": 64.47,
+        "put_iv": 64.47
       },
       "35000": {
-        "call_oi": 47.6,
-        "put_oi": 1722.8,
-        "call_iv": 85.9,
-        "put_iv": 85.91
+        "call_oi": 51.0,
+        "put_oi": 1657.7,
+        "call_iv": 86.18,
+        "put_iv": 86.18
       },
       "84000": {
-        "call_oi": 808.2,
+        "call_oi": 809.2,
         "put_oi": 417.8,
-        "call_iv": 65.8,
-        "put_iv": 65.8
+        "call_iv": 64.7,
+        "put_iv": 64.7
       },
       "74000": {
-        "call_oi": 242.1,
+        "call_oi": 242.5,
         "put_oi": 523.2,
-        "call_iv": 63.62,
-        "put_iv": 63.62
+        "call_iv": 63.34,
+        "put_iv": 63.34
       }
     }
   },
@@ -1102,34 +1102,34 @@
     "26MAR27"
   ],
   "skew": {
-    "11DEC26": 26.58,
-    "25DEC26": 16.28,
-    "26MAR27": 8.27
+    "11DEC26": 18.56,
+    "25DEC26": 10.99,
+    "26MAR27": 7.34
   },
   "gamma_flip": {
-    "11DEC26": 50092,
-    "25DEC26": 54774,
-    "26MAR27": 45957
+    "11DEC26": 42755,
+    "25DEC26": 54529,
+    "26MAR27": 45367
   },
-  "regime": "NEG",
-  "gamma_flip_main": 50092,
-  "oi_change": 0.1866,
-  "fr_change": -0.010552,
-  "oi_change_pct": 6.01,
-  "perp_basis": 3.89,
-  "perp_basis_pct": 0.0087,
-  "atm_iv_11DEC26": 113.34,
-  "pcr_atm_11DEC26": 1.87,
-  "pcr_otm_11DEC26": 0.168,
-  "pcr_atm_25DEC26": 8.952,
-  "pcr_otm_25DEC26": 0.183,
-  "pcr_atm_26MAR27": 3.587,
-  "pcr_otm_26MAR27": 0.139,
+  "regime": "POS",
+  "gamma_flip_main": 42755,
+  "oi_change": -0.2163,
+  "fr_change": -0.005876,
+  "oi_change_pct": -6.57,
+  "perp_basis": -15.35,
+  "perp_basis_pct": -0.0333,
+  "atm_iv_11DEC26": 121.92,
+  "pcr_atm_11DEC26": 1.958,
+  "pcr_otm_11DEC26": 0.166,
+  "pcr_atm_25DEC26": 8.985,
+  "pcr_otm_25DEC26": 0.189,
+  "pcr_atm_26MAR27": 5.775,
+  "pcr_otm_26MAR27": 0.141,
   "max_pain_11DEC26": 55000,
   "max_pain_25DEC26": 65000,
   "max_pain_26MAR27": 65000,
-  "oi_concentration_11DEC26": 23.4,
-  "oi_concentration_25DEC26": 17.3,
-  "oi_concentration_26MAR27": 16.2,
-  "timestamp": "2026-12-06T10:28:07.510578+00:00"
+  "oi_concentration_11DEC26": 23.9,
+  "oi_concentration_25DEC26": 17.2,
+  "oi_concentration_26MAR27": 16.1,
+  "timestamp": "2026-12-06T19:18:57.307103+00:00"
 }
