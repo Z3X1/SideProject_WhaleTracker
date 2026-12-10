@@ -4196,6 +4196,45 @@
       },
       "error_sigma": null,
       "error_usd": null
+    },
+    {
+      "snapshot_num": 150,
+      "expiry": "11DEC26",
+      "timestamp": "2026-12-10T19:52:14.171249+00:00",
+      "t_days_at_record": 0.51,
+      "predicted_median": 48576.75,
+      "predicted_mode": 50000,
+      "sigma": 2305.24,
+      "regime_at_prediction": "NEG",
+      "spot_at_record": 47551.82,
+      "actual_settlement": null,
+      "components": {
+        "gbm": 11887.95,
+        "gex": 7500.0,
+        "behavior": 15585.42,
+        "bayesian": 7603.37,
+        "timedecay": 6000.0
+      },
+      "weights_used": {
+        "gbm": 0.25,
+        "gex": 0.15,
+        "behavior": 0.32,
+        "bayesian": 0.16,
+        "timedecay": 0.12
+      },
+      "signals": {
+        "fr": 0.0001,
+        "skew": -1.51,
+        "skew_raw": 23.49,
+        "dvol": 92.61782,
+        "pcr_main": 1.613,
+        "macd_4h": -53.37,
+        "regime_pos": 0.0,
+        "gamma_flip": 57309.0,
+        "contradiction": 0.0
+      },
+      "error_sigma": null,
+      "error_usd": null
     }
   ],
   "current_weights": {
